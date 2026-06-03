@@ -4,6 +4,7 @@ import psycopg2
 from psycopg2 import Error as Psycopg2Error
 from psycopg2.errors import UniqueViolation, OperationalError
 
+print("Подключение к БД")
 conn=psycopg2.connect(
     database="Aviasales",
     host="localhost",
